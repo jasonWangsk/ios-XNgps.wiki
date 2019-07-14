@@ -1,4 +1,5 @@
 Welcome to the ios-XNgps wiki!
+
 1.获取 GCJ-02 标准的地理位置坐标：在高德地图或者 Google 地图中找到xxxx的经纬度坐标（GCJ-02 标准）为121.505385,31.233526，如下图：
 2.获取 WGS-84 标准的地理位置坐标：利用转换工具将获取到的 GCJ-02 标准的坐标转换成 WGS-84 标准的坐标，如下图，最终获取到的 WGS-84 坐标为121.50097295,31.23555959。
 转换工具http://www.dituwa.com/tool/gpxaxes
